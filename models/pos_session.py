@@ -31,5 +31,5 @@ class PosSession(models.Model):
         return: A dictionary containing the POS data.
         """
         res = super()._load_pos_data(data)
-        res['res_users'] = self.env['res.users'].search_read(fields=['id','name'])
+        res['res_users'] = self.env['hr.employee'].search_read(fields=['id','name'])
         return res

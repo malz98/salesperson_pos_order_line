@@ -26,5 +26,5 @@ class ProductProduct(models.Model):
     """The class ProductProduct is used to inherit product.product"""
     _inherit = 'product.product'
 
-    pos_sales_person_id = fields.Many2one('res.users', string="Sales Person",
+    pos_sales_person_id = fields.Many2one('hr.employee', string="Sales Person",
                                           help="Pos sales person")

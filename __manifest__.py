@@ -30,7 +30,7 @@
     'company': 'Cybrosys Techno Solutions',
     'maintainer': 'Cybrosys Techno Solutions',
     'website': "https://www.cybrosys.com",
-    'depends': ['point_of_sale'],
+    'depends': ['point_of_sale', 'hr'],
     'data': [
         'views/pos_orderline_views.xml',
     ],

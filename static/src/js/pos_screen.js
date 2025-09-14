@@ -24,7 +24,7 @@ patch(ControlButtons.prototype, {
                     });
     return;
     }
-     this.res_users = await this.orm.call("res.users", "search_read", [[], ['id', 'name']]);
+     this.res_users = await this.orm.call("hr.employee", "search_read", [[], ['id', 'name']]);
      const salespersonList = this.res_users.map((salesperson) => ({
         id: salesperson.id,
         item: salesperson,
